@@ -30,6 +30,6 @@ Qué respondió la última vez queda en `datos/historico/estado.json`.
   semanas. Por eso aquí se guarda cada día y la historia crece con el tiempo.
 
 - **Yahoo Finance.** Sus términos no permiten bajar datos de forma automática, y no tiene API oficial gratis.
-- **CryptoPanic.** Su API gratis pide abrir una cuenta para tener la clave. Se puede sumar si Jose la abre.
+- **CryptoPanic.** Su API gratis pide abrir una cuenta para tener la clave. Se puede sumar si se abre la cuenta.
 - **Puntaje de sentimiento de noticias.** Por ahora no: los titulares solo se guardan. Si se agrega, no sería
   determinístico y se marcaría así.
