@@ -21,7 +21,18 @@ from datos.red import pedir  # noqa: E402
 
 HIST = os.path.join(AQUI, "historico")
 DESDE = datetime(2020, 1, 1, tzinfo=timezone.utc)
-MONEDAS = ("BTC", "ETH")
+
+
+def monedas_activas():
+    """Lee datos/monedas.json; si no está, BTC y ETH."""
+    ruta = os.path.join(AQUI, "monedas.json")
+    try:
+        return tuple(m["simbolo"] for m in json.load(open(ruta))["monedas"] if m.get("activa"))
+    except (OSError, ValueError, KeyError):
+        return ("BTC", "ETH")
+
+
+MONEDAS = monedas_activas()
 ESTADO = {}
 
 
@@ -213,6 +224,14 @@ def bajar_oi():
 VALOR_CONTRATO = {"BTC": 0.01, "ETH": 0.1}  # BTC-USDT-SWAP y ETH-USDT-SWAP
 
 
+def valor_contrato(m):
+    """Cuánto de la moneda vale un contrato de OKX; lo pregunta a OKX si no está en la tabla."""
+    if m not in VALOR_CONTRATO:
+        r = pedir(f"https://www.okx.com/api/v5/public/instruments?instType=SWAP&instId={m}-USDT-SWAP")
+        VALOR_CONTRATO[m] = float(r["data"][0]["ctVal"])
+    return VALOR_CONTRATO[m]
+
+
 def bajar_liquidaciones():
     for m in MONEDAS:
         clave = f"liquidaciones okx {m}"
@@ -229,7 +248,7 @@ def bajar_liquidaciones():
                 for d in det:
                     ts = int(d["ts"])
                     px = float(d["bkPx"])
-                    usd = float(d["sz"]) * VALOR_CONTRATO[m] * px
+                    usd = float(d["sz"]) * valor_contrato(m) * px
                     # clave en ms + lado para no repetir; posSide long = se liquidó un largo
                     nuevas[ts * 10 + (1 if d.get("posSide") == "long" else 2)] = [
                         d.get("posSide") or d.get("side"), px, round(usd, 2)]
