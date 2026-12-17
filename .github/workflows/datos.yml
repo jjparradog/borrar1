@@ -1,0 +1,45 @@
+# Baja datos públicos una vez al día y los guarda en este repo.
+# Sin cuentas, sin claves, sin estrategias. Si una fuente falla, sigue con las demás
+# y lo anota en datos/historico/estado.json.
+name: Datos diarios
+
+on:
+  schedule:
+    - cron: "15 11 * * *"   # 6:15 am en Bogotá
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/datos.yml"
+      - "datos/*.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos-diarios
+  cancel-in-progress: false
+
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Velas, FRED, interés abierto y liquidaciones
+        run: python datos/descargar.py todo
+        continue-on-error: true
+      - name: Calendario macro y titulares
+        run: python datos/noticias.py todo
+        continue-on-error: true
+      - name: Guardar
+        run: |
+          git config user.name "jtrading-datos"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add datos/historico
+          if git diff --cached --quiet; then echo "sin cambios"; exit 0; fi
+          git commit -m "Datos $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
