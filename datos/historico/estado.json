@@ -3,154 +3,154 @@
   "filas": 0,
   "nota": "https://www.bls.gov/schedule/news_release/empsit.htm -> HTTP 403",
   "ok": false,
-  "revisado": "2026-12-21T20:22Z"
+  "revisado": "2026-12-22T18:05Z"
  },
  "calendario FOMC": {
   "filas": 56,
   "nota": "",
   "ok": true,
-  "revisado": "2026-12-21T20:22Z"
+  "revisado": "2026-12-22T18:05Z"
  },
  "calendario IPC": {
   "filas": 0,
   "nota": "https://www.bls.gov/schedule/news_release/cpi.htm -> HTTP 403",
   "ok": false,
-  "revisado": "2026-12-21T20:22Z"
+  "revisado": "2026-12-22T18:05Z"
  },
  "fred DFF": {
   "filas": 0,
   "hasta": null,
   "nota": "https://fred.stlouisfed.org/graph/fredgraph.csv -> TimeoutError",
   "ok": false,
-  "revisado": "2026-12-21T20:19Z"
+  "revisado": "2026-12-22T18:01Z"
  },
  "fred DTWEXBGS": {
   "filas": 0,
   "hasta": null,
   "nota": "https://fred.stlouisfed.org/graph/fredgraph.csv -> TimeoutError",
   "ok": false,
-  "revisado": "2026-12-21T20:21Z"
+  "revisado": "2026-12-22T18:04Z"
  },
  "liquidaciones okx BTC": {
-  "filas": 3702,
-  "hasta": "2026-12-21 20:03",
+  "filas": 4669,
+  "hasta": "2026-12-22 18:00",
   "nota": "",
   "ok": true,
-  "revisado": "2026-12-21T20:22Z"
+  "revisado": "2026-12-22T18:04Z"
  },
  "liquidaciones okx ETH": {
-  "filas": 3626,
-  "hasta": "2026-12-21 19:29",
+  "filas": 4592,
+  "hasta": "2026-12-22 17:50",
   "nota": "",
   "ok": true,
-  "revisado": "2026-12-21T20:22Z"
+  "revisado": "2026-12-22T18:04Z"
  },
  "oi binance BTC": {
   "filas": 0,
   "hasta": null,
   "nota": "https://fapi.binance.com/futures/data/openInterestHist -> HTTP 451",
   "ok": false,
-  "revisado": "2026-12-21T20:21Z"
+  "revisado": "2026-12-22T18:04Z"
  },
  "oi binance ETH": {
   "filas": 0,
   "hasta": null,
   "nota": "https://fapi.binance.com/futures/data/openInterestHist -> HTTP 451",
   "ok": false,
-  "revisado": "2026-12-21T20:21Z"
+  "revisado": "2026-12-22T18:04Z"
  },
  "oi bybit BTC": {
   "filas": 0,
   "hasta": null,
   "nota": "https://api.bybit.com/v5/market/open-interest -> HTTP 403",
   "ok": false,
-  "revisado": "2026-12-21T20:21Z"
+  "revisado": "2026-12-22T18:04Z"
  },
  "oi bybit ETH": {
   "filas": 0,
   "hasta": null,
   "nota": "https://api.bybit.com/v5/market/open-interest -> HTTP 403",
   "ok": false,
-  "revisado": "2026-12-21T20:21Z"
+  "revisado": "2026-12-22T18:04Z"
  },
  "oi okx BTC": {
-  "filas": 476,
-  "hasta": "2026-12-21 20:00",
+  "filas": 498,
+  "hasta": "2026-12-22 18:00",
   "nota": "",
   "ok": true,
-  "revisado": "2026-12-21T20:21Z"
+  "revisado": "2026-12-22T18:04Z"
  },
  "oi okx ETH": {
-  "filas": 476,
-  "hasta": "2026-12-21 20:00",
+  "filas": 498,
+  "hasta": "2026-12-22 18:00",
   "nota": "",
   "ok": true,
-  "revisado": "2026-12-21T20:21Z"
+  "revisado": "2026-12-22T18:04Z"
  },
  "titulares coindesk": {
-  "filas": 12,
+  "filas": 14,
   "nota": "nuevos",
   "ok": true,
-  "revisado": "2026-12-21T20:22Z"
+  "revisado": "2026-12-22T18:05Z"
  },
  "titulares cointelegraph": {
-  "filas": 15,
+  "filas": 19,
   "nota": "nuevos",
   "ok": true,
-  "revisado": "2026-12-21T20:22Z"
+  "revisado": "2026-12-22T18:05Z"
  },
  "titulares decrypt": {
-  "filas": 8,
+  "filas": 6,
   "nota": "nuevos",
   "ok": true,
-  "revisado": "2026-12-21T20:22Z"
+  "revisado": "2026-12-22T18:05Z"
  },
  "titulares gdelt": {
-  "filas": 2,
+  "filas": 21,
   "nota": "nuevos",
   "ok": true,
-  "revisado": "2026-12-21T20:22Z"
+  "revisado": "2026-12-22T18:05Z"
  },
  "velas armadas BTC-USD 4h": {
-  "filas": 15281,
-  "hasta": "2026-12-21 16:00",
+  "filas": 15286,
+  "hasta": "2026-12-22 12:00",
   "nota": "",
   "ok": true,
-  "revisado": "2026-12-21T20:17Z"
+  "revisado": "2026-12-22T17:59Z"
  },
  "velas armadas ETH-USD 4h": {
-  "filas": 15281,
-  "hasta": "2026-12-21 16:00",
+  "filas": 15286,
+  "hasta": "2026-12-22 12:00",
   "nota": "",
   "ok": true,
-  "revisado": "2026-12-21T20:17Z"
+  "revisado": "2026-12-22T17:59Z"
  },
  "velas coinbase BTC-USD 1d": {
-  "filas": 2546,
-  "hasta": "2026-12-20 00:00",
+  "filas": 2547,
+  "hasta": "2026-12-21 00:00",
   "nota": "",
   "ok": true,
-  "revisado": "2026-12-21T20:17Z"
+  "revisado": "2026-12-22T17:59Z"
  },
  "velas coinbase BTC-USD 1h": {
-  "filas": 61124,
-  "hasta": "2026-12-21 19:00",
+  "filas": 61145,
+  "hasta": "2026-12-22 16:00",
   "nota": "",
   "ok": true,
-  "revisado": "2026-12-21T20:17Z"
+  "revisado": "2026-12-22T17:59Z"
  },
  "velas coinbase ETH-USD 1d": {
-  "filas": 2546,
-  "hasta": "2026-12-20 00:00",
+  "filas": 2547,
+  "hasta": "2026-12-21 00:00",
   "nota": "",
   "ok": true,
-  "revisado": "2026-12-21T20:17Z"
+  "revisado": "2026-12-22T17:59Z"
  },
  "velas coinbase ETH-USD 1h": {
-  "filas": 61124,
-  "hasta": "2026-12-21 19:00",
+  "filas": 61145,
+  "hasta": "2026-12-22 16:00",
   "nota": "",
   "ok": true,
-  "revisado": "2026-12-21T20:17Z"
+  "revisado": "2026-12-22T17:59Z"
  }
 }
